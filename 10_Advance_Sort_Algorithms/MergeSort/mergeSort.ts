@@ -5,7 +5,7 @@
 
 import { merge } from './merge';
 
-export const mergeSort = (array) => {
+export const mergeSort = (array: number[]): number[] => {
   if (array.length <= 1) return array;
 
   const mid = Math.floor(array.length / 2);

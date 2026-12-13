@@ -1,17 +1,15 @@
-﻿const getDigit = (num, i) => {
+﻿export const getDigit = (num: number, i: number): number => {
   return Math.floor((Math.abs(num) / 10 ** i) % 10);
 };
 
 console.log(getDigit(132578, 0));
 
-const digitCount = (num) => {
-  if (num === 0) return 1;
-  return Math.ceil(Math.log10(Math.abs(num)));
-};
+// log10 mis-counts 1 and exact powers of ten.
+export const digitCount = (num: number): number => String(Math.abs(num)).length;
 
 console.log(digitCount(332578));
 
-const mostDigits = (array) => {
+export const mostDigits = (array: number[]): number => {
   let maxDigits = 0;
   for (let i = 0; i < array.length; i++) {
     maxDigits = Math.max(maxDigits, digitCount(array[i]));

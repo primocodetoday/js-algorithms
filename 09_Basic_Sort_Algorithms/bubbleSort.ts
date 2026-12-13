@@ -5,12 +5,12 @@
 // If arr[j] is greater than arr[j+1], swap those two values!
 // Return the sorted array
 
-const swapES6 = (arr, idx1, idx2) => {
+const swapES6 = (arr: number[], idx1: number, idx2: number): void => {
   [arr[idx1], arr[idx2]] = [arr[idx2], arr[idx1]];
 };
 
-const bubbleSort = (arr) => {
-  let swap;
+export const bubbleSort = (arr: number[]): number[] => {
+  let swap = false;
   for (let i = arr.length; i > 0; i--) {
     swap = false;
     for (let j = 0; j < i - 1; j++) {

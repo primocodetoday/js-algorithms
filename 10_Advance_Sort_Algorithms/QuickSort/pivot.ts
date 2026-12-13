@@ -9,11 +9,11 @@
 
 import { swap } from './swap';
 
-export const pivot = (array, start = 0, end = array.length - 1) => {
+export const pivot = (array: number[], start = 0, end = array.length - 1): number => {
   const piv = array[start];
   let storeIndex = start;
 
-  for (let i = start + 1; i < end; i++) {
+  for (let i = start + 1; i <= end; i++) {
     if (piv > array[i]) {
       storeIndex++;
       swap(array, storeIndex, i);

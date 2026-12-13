@@ -1,4 +1,4 @@
-﻿const productOfArray = (arr) => {
+﻿export const productOfArray = (arr: number[]): number => {
   if (arr.length === 0) {
     return 1;
   }

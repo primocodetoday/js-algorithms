@@ -5,8 +5,8 @@
 // If the value in the first array is larger than the value in the second array, push the value in the second array into our results and move on to the next value in the second array
 // Once we exhaust one array, push in all remaining values from the other array
 
-export const merge = (arr1, arr2) => {
-  const results = [];
+export const merge = <T extends number | string>(arr1: T[], arr2: T[]): T[] => {
+  const results: T[] = [];
   let i = 0;
   let j = 0;
 

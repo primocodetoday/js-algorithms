@@ -11,7 +11,7 @@ export const factorial1 = (num: number) => {
 
 // Recursive
 export const factorial2 = (num: number): number => {
-  if (num === 1) return 1;
+  if (num <= 1) return 1;
 
   return num * factorial2(num - 1);
 };

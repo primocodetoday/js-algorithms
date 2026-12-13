@@ -35,7 +35,7 @@ const newArr = objects.flatMap((element) => {
 // console.log(newArr);
 
 const newAr = objects
-  .reduce((acc, item) => {
+  .reduce((acc: { name: string; price: number }[], item) => {
     if (item.name_2) {
       return [
         ...acc,

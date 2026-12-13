@@ -1,8 +1,8 @@
 ﻿// Write a function called power which accepts a base and an exponent.
 // The function should return the power of the base to the exponent.
-//  This function should mimic the functionality of Math.pow
+// This function should mimic the functionality of Math.pow
 
-const power = (base, pow) => {
+export const power = (base: number, pow: number): number => {
   if (pow === 0) return 1;
   return base * power(base, pow - 1);
 };

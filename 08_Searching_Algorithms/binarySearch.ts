@@ -1,4 +1,4 @@
-﻿const binarySearch = (arr, item) => {
+﻿export const binarySearch = (arr: number[], item: number): number => {
   let left = 0;
   let right = arr.length - 1;
 
