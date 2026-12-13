@@ -6,11 +6,11 @@
 // If the "minimum" is not the value (index) you initially began with, swap the two values.
 // Repeat this with the next element until the array is sorted.
 
-const swapES6 = (arr, idx1, idx2) => {
+const swapES6 = (arr: number[], idx1: number, idx2: number): void => {
   [arr[idx1], arr[idx2]] = [arr[idx2], arr[idx1]];
 };
 
-export const selectionSort = (arr) => {
+export const selectionSort = (arr: number[]): number[] => {
   for (let i = 0; i < arr.length; i++) {
     let min = i;
 
@@ -25,4 +25,4 @@ export const selectionSort = (arr) => {
 };
 // O(n^2)
 
-// console.log(selectionSort([3, 1, 5, 12, 7, 2, 8, 6, 4]));
+console.log(selectionSort([3, 1, 5, 12, 7, 2, 8, 6, 4]));

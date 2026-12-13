@@ -10,17 +10,17 @@
 
 import { getDigit, mostDigits } from './helpers';
 
-export const radixSort = (array) => {
+export const radixSort = (array: number[]): number[] => {
   const maxDigit = mostDigits(array);
   for (let k = 0; k < maxDigit; k++) {
-    const digitBuckets = Array.from({ length: 10 }, () => []);
+    const digitBuckets: number[][] = Array.from({ length: 10 }, () => []);
     for (let i = 0; i < array.length; i++) {
       const digit = getDigit(array[i], k);
       digitBuckets[digit].push(array[i]);
     }
-    array = [].concat(...digitBuckets);
+    array = ([] as number[]).concat(...digitBuckets);
   }
   return array;
 };
 
-// console.log(radixSort([3221, 1, 10, 9680, 577, 7, 5622, 4793, 203, 82, 599, 743, 4127]));
+console.log(radixSort([3221, 1, 10, 9680, 577, 7, 5622, 4793, 203, 82, 599, 743, 4127]));

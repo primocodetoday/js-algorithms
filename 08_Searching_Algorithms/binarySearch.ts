@@ -1,4 +1,4 @@
-﻿export const binarySearch = (arr, item) => {
+﻿export const binarySearch = (arr: number[], item: number): number => {
   let left = 0;
   let right = arr.length - 1;
 
@@ -16,7 +16,7 @@
   return -1;
 };
 
-// console.log(binarySearch([1, 2, 3, 4, 5, 6, 7, 8, 9], 9));
+console.log(binarySearch([1, 2, 3, 4, 5, 6, 7, 8, 9], 9));
 
 // O(log n)
 // 16 items = max 4 steps 2^4 = 16

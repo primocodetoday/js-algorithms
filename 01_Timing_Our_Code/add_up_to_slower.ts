@@ -1,4 +1,4 @@
-function addUpTo(n) {
+export function addUpTo(n: number): number {
   let total = 0;
   for (let i = 1; i <= n; i += 1) {
     total += i;

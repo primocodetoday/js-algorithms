@@ -1,9 +1,10 @@
 ﻿import { countDown } from '../countDown';
 
 test('countDown() works as expected', () => {
-  console.log = jest.fn();
+  const log = vi.spyOn(console, 'log').mockImplementation(() => {});
 
   countDown(99);
 
-  expect(console.log).toHaveBeenCalledTimes(100);
+  expect(log).toHaveBeenCalledTimes(100);
+  log.mockRestore();
 });

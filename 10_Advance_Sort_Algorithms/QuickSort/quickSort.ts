@@ -5,7 +5,7 @@
 
 import { pivot } from './pivot';
 
-export const quickSort = (arr, left = 0, right = arr.length - 1) => {
+export const quickSort = (arr: number[], left = 0, right = arr.length - 1): number[] => {
   if (left < right) {
     const pivotIdx = pivot(arr, left, right);
     // left

@@ -1,7 +1,4 @@
-﻿/* eslint-disable no-restricted-syntax */
-/* eslint-disable no-plusplus */
-
-// UNDERSTAND THE PROBLEM
+﻿// UNDERSTAND THE PROBLEM
 // 1. Can I restate the problem in my own words?
 // 2. What are the inputs that go into the problem?
 // 3. What are the outputs that should come from the solution to the problem?
@@ -43,8 +40,8 @@
 // Write a simplified solution
 // Then incorporate that difficulty back in
 
-function charCount1(str) {
-  const result = {}; // make object to return at end
+export function charCount1(str: string): Record<string, number> {
+  const result: Record<string, number> = {}; // make object to return at end
   for (let i = 0; i < str.length; i += 1) {
     // loop over string, for each character
     const char = str[i].toLowerCase();
@@ -62,8 +59,8 @@ function charCount1(str) {
 }
 // Another solution
 
-function charCount2(str) {
-  const obj = {};
+export function charCount2(str: string): Record<string, number> {
+  const obj: Record<string, number> = {};
   for (let i = 0; i < str.length; i += 1) {
     const char = str[i].toLowerCase();
     if (/[a-z0-9]/.test(char)) {
@@ -78,8 +75,8 @@ function charCount2(str) {
 }
 // Refactoring;
 
-function charCount3(str) {
-  const obj = {};
+export function charCount3(str: string): Record<string, number> {
+  const obj: Record<string, number> = {};
   for (let char of str) {
     char = char.toLowerCase();
     if (/[a-z0-9]/.test(char)) {
@@ -92,7 +89,7 @@ function charCount3(str) {
 // Refactor 2
 
 // charCodeAt is more efficient than regexp
-function isAlphaNumeric(char) {
+export function isAlphaNumeric(char: string): boolean {
   const code = char.charCodeAt(0);
   if (
     !(code > 47 && code < 58) && // numeric (0-9)
@@ -104,8 +101,8 @@ function isAlphaNumeric(char) {
   return true;
 }
 
-function charCount4(str) {
-  const obj = {};
+export function charCount4(str: string): Record<string, number> {
+  const obj: Record<string, number> = {};
   for (let char of str) {
     if (isAlphaNumeric(char)) {
       char = char.toLowerCase();
