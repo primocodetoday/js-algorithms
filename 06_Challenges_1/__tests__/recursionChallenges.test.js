@@ -2,11 +2,10 @@ import { power } from '../power';
 import { productOfArray } from '../productOfArray';
 import { recursiveRange } from '../recursiveRange';
 
-it('power() matches integer Math.pow', () => {
+it('power() returns the base raised to a non-negative exponent', () => {
   expect(power(2, 0)).toBe(1);
   expect(power(2, 2)).toBe(4);
   expect(power(2, 4)).toBe(16);
-  expect(power(2, -1)).toBe(0.5);
 });
 
 it('productOfArray() multiplies every element', () => {

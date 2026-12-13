@@ -1,6 +1,3 @@
-/* eslint-disable guard-for-in */
-/* eslint-disable no-restricted-syntax */
-
 // Frequency Pattern 1
 // Write a function called same, which accepts two arrays.
 // The function should return true if every value in the array has it's corresponding value squared in the second array.
@@ -42,12 +39,13 @@ export const same2 = (arr1: number[], arr2: number[]) => {
     frequencyCounter2[val] = (frequencyCounter2[val] || 0) + 1;
   }
 
-  for (const key in frequencyCounter1) {
-    const squaredKey = Number(key) ** 2;
+  for (const key of Object.keys(frequencyCounter1)) {
+    const value = Number(key);
+    const squaredKey = value ** 2;
     if (!(squaredKey in frequencyCounter2)) {
       return false;
     }
-    if (frequencyCounter2[squaredKey] !== frequencyCounter1[Number(key)]) {
+    if (frequencyCounter2[squaredKey] !== frequencyCounter1[value]) {
       return false;
     }
   }

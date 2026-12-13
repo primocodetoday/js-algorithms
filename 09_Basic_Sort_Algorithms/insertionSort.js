@@ -15,3 +15,5 @@ export const insertionSort = (arr) => {
   return arr;
 };
 // O(n^2)
+
+// console.log(insertionSort([3, 1, 5, 12, 7, 2, 8, 6, 4]));

@@ -10,7 +10,7 @@
   "scripts": {
     "test": "jest --coverage",
     "test:watch": "jest --coverage --watch",
-    "test-all": "jest --coverage",
+    "test-all": "jest --coverage --watchAll",
     "make-badges": "istanbul-badges-readme"
   },
   "author": "Primoza",

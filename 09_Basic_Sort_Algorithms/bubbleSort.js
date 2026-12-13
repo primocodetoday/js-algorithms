@@ -25,3 +25,5 @@ export const bubbleSort = (arr) => {
   return arr;
 };
 // O(n^2)
+
+// console.log(bubbleSort([3, 1, 5, 12, 7, 2, 8, 6, 4]));

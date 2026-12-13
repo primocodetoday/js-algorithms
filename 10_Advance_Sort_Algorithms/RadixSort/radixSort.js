@@ -22,3 +22,5 @@ export const radixSort = (array) => {
   }
   return array;
 };
+
+// console.log(radixSort([3221, 1, 10, 9680, 577, 7, 5622, 4793, 203, 82, 599, 743, 4127]));

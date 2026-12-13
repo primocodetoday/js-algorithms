@@ -24,3 +24,5 @@ export const selectionSort = (arr) => {
   return arr;
 };
 // O(n^2)
+
+// console.log(selectionSort([3, 1, 5, 12, 7, 2, 8, 6, 4]));
