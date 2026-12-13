@@ -8,8 +8,9 @@
     "url": "https://github.com/primocodetoday/js-algorithms.git"
   },
   "scripts": {
-    "test": "jest --coverage --watch",
-    "test-all": "jest --coverage --watchAll",
+    "test": "jest --coverage",
+    "test:watch": "jest --coverage --watch",
+    "test-all": "jest --coverage",
     "make-badges": "istanbul-badges-readme"
   },
   "author": "Primoza",

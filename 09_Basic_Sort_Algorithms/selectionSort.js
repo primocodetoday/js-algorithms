@@ -10,7 +10,7 @@ const swapES6 = (arr, idx1, idx2) => {
   [arr[idx1], arr[idx2]] = [arr[idx2], arr[idx1]];
 };
 
-const selectionSort = (arr) => {
+export const selectionSort = (arr) => {
   for (let i = 0; i < arr.length; i++) {
     let min = i;
 
@@ -24,5 +24,3 @@ const selectionSort = (arr) => {
   return arr;
 };
 // O(n^2)
-
-console.log(selectionSort([3, 1, 5, 12, 7, 2, 8, 6, 4]));

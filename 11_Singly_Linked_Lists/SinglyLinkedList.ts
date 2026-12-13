@@ -63,7 +63,6 @@ export class SinglyLinkedList {
     if (!this.head) {
       this.head = newNode;
       this.tail = this.head;
-      this.length = 1;
     } else {
       newNode.next = this.head;
       this.head = newNode;

@@ -68,10 +68,12 @@ describe('DoublyLinkedList Class works properly', () => {
 
   it('and unshift(value) works fine', () => {
     list.unshift('5');
+    expect(list.length).toBe(1);
     expect(list.head!.value).toBe('5');
     expect(list.tail!.value).toBe('5');
 
     list.unshift('10');
+    expect(list.length).toBe(2);
     expect(list.head!.value).toBe('10');
     expect(list.head!.next!.value).toBe('5');
     expect(list.tail!.prev!.value).toBe('10');

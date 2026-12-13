@@ -69,7 +69,6 @@ export class DoublyLinkedList {
     if (!this.head) {
       this.head = newNode;
       this.tail = this.head;
-      this.length = 1;
     } else {
       this.head.prev = newNode;
       newNode.next = this.head;

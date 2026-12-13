@@ -7,7 +7,7 @@ export class BinarySearchTree {
     this.root = null;
   }
 
-  insert(value: string | number) {
+  insert(value: number) {
     const newNode = new Node(value);
     if (!this.root) {
       this.root = newNode;
@@ -36,7 +36,7 @@ export class BinarySearchTree {
     }
   }
 
-  find(value: string | number) {
+  find(value: number) {
     if (!this.root) return false;
     let current = this.root;
     let found = false;

@@ -9,7 +9,7 @@ const swapES6 = (arr, idx1, idx2) => {
   [arr[idx1], arr[idx2]] = [arr[idx2], arr[idx1]];
 };
 
-const bubbleSort = (arr) => {
+export const bubbleSort = (arr) => {
   let swap;
   for (let i = arr.length; i > 0; i--) {
     swap = false;
@@ -25,5 +25,3 @@ const bubbleSort = (arr) => {
   return arr;
 };
 // O(n^2)
-
-console.log(bubbleSort([3, 1, 5, 12, 7, 2, 8, 6, 4]));
