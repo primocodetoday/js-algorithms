@@ -31,4 +31,4 @@ Thresholds in @vitest.config.ts are lines 90 and statements 90. Coverage include
 
 ## Commits and pull requests
 
-Commits are `dev: <what landed>` or a sentence (`Fix unfinished algorithms and make the test suite exit.`). Dependabot uses `build(deps):`. CI in @.github/workflows/ci.yml runs `npm run typecheck` and `npm test` on push and pull request. Pull requests target `master`.
+Commits are `dev: <what landed>` or a sentence (`Fix unfinished algorithms and make the test suite exit.`). Dependabot uses `build(deps):`. CI in @.github/workflows/ci.yml runs `npm run typecheck` and `npm test` on pull request only. Pull requests target `develop`.
