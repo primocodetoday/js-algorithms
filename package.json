@@ -8,6 +8,7 @@
     "url": "https://github.com/primocodetoday/js-algorithms.git"
   },
   "scripts": {
+    "typecheck": "tsc --noEmit",
     "test": "vitest run --coverage",
     "test:watch": "vitest --coverage",
     "test-all": "vitest --coverage",
